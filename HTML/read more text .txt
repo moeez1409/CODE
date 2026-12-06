@@ -1,0 +1,106 @@
+<style>
+.read-box {
+    margin-bottom: 20px;
+}
+
+.read-content {
+    display: none;
+}
+
+.read-btn {
+    display: inline-block;
+    margin-top: 8px;
+    color: #0073aa;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.read-check {
+    display: none;
+}
+
+.read-check:checked ~ .read-content {
+    display: block;
+}
+
+.read-check:checked ~ .read-btn .more {
+    display: none;
+}
+
+.read-check:checked ~ .read-btn .less {
+    display: inline;
+}
+
+.read-btn .less {
+    display: none;
+}
+</style>
+
+
+<!-- BOX 1 -->
+<div class="read-box">
+    <h3>Box 1</h3>
+
+    <p>
+        Yeh Box 1 ka starting text hai. 
+        Yeh text normally nazar aayega.
+    </p>
+
+    <input type="checkbox" id="read1" class="read-check">
+
+    <div class="read-content">
+        Yeh Box 1 ka hidden text hai jo Read More par click karne ke baad nazar aayega.
+        Yahan aap apna additional content likh sakte hain.
+    </div>
+
+    <label for="read1" class="read-btn">
+        <span class="more">Read More</span>
+        <span class="less">Read Less</span>
+    </label>
+</div>
+
+
+<!-- BOX 2 -->
+<div class="read-box">
+    <h3>Box 2</h3>
+
+    <p>
+        Yeh Box 2 ka starting text hai.
+        Yeh text normally nazar aayega.
+    </p>
+
+    <input type="checkbox" id="read2" class="read-check">
+
+    <div class="read-content">
+        Yeh Box 2 ka hidden text hai jo Read More par click karne ke baad nazar aayega.
+        Yahan aap apna additional content likh sakte hain.
+    </div>
+
+    <label for="read2" class="read-btn">
+        <span class="more">Read More</span>
+        <span class="less">Read Less</span>
+    </label>
+</div>
+
+
+<!-- BOX 3 -->
+<div class="read-box">
+    <h3>Box 3</h3>
+
+    <p>
+        Yeh Box 3 ka starting text hai.
+        Yeh text normally nazar aayega.
+    </p>
+
+    <input type="checkbox" id="read3" class="read-check">
+
+    <div class="read-content">
+        Yeh Box 3 ka hidden text hai jo Read More par click karne ke baad nazar aayega.
+        Yahan aap apna additional content likh sakte hain.
+    </div>
+
+    <label for="read3" class="read-btn">
+        <span class="more">Read More</span>
+        <span class="less">Read Less</span>
+    </label>
+</div>
